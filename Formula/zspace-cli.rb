@@ -5,12 +5,12 @@
 class ZspaceCli < Formula
   desc "极空间 NAS 的命令行与 MCP 服务"
   homepage "https://github.com/vangie/zspace-cli"
-  version "0.1.4"
+  version "0.1.5"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/vangie/zspace-cli/releases/download/v0.1.4/zspace_0.1.4_darwin_amd64.tar.gz"
-      sha256 "ff97c85e8adaf793df66d8a11cf4e7a54eec12f966d2c8fe54bdabd5f2f6217e"
+      url "https://github.com/vangie/zspace-cli/releases/download/v0.1.5/zspace_0.1.5_darwin_amd64.tar.gz"
+      sha256 "61e48e11dd290d954b3bcc196a8407dd1ed00894cafabe93ee82be370aaaa912"
 
       define_method(:install) do
         bin.install "zspace"
@@ -18,8 +18,8 @@ class ZspaceCli < Formula
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/vangie/zspace-cli/releases/download/v0.1.4/zspace_0.1.4_darwin_arm64.tar.gz"
-      sha256 "539f82dd4dc16be16511fe333856cb767c693feeb5010be32563e2bebbf5f63f"
+      url "https://github.com/vangie/zspace-cli/releases/download/v0.1.5/zspace_0.1.5_darwin_arm64.tar.gz"
+      sha256 "28ec8f42f625575665e1e71522dca576e175069d61d53c27edbc4d5d63cfedbc"
 
       define_method(:install) do
         bin.install "zspace"
@@ -30,16 +30,16 @@ class ZspaceCli < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vangie/zspace-cli/releases/download/v0.1.4/zspace_0.1.4_linux_amd64.tar.gz"
-      sha256 "6abc723e606c6faff8ad3dc21b41addc5ca6b7525c3fcfc18a2b7d01a366361e"
+      url "https://github.com/vangie/zspace-cli/releases/download/v0.1.5/zspace_0.1.5_linux_amd64.tar.gz"
+      sha256 "8082c7e833cdb5ba5025f2cfce476aca1ab9ac33ad3b3f22efe9ed77d9dafe40"
       define_method(:install) do
         bin.install "zspace"
         bin.install "zspace-mcp"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/vangie/zspace-cli/releases/download/v0.1.4/zspace_0.1.4_linux_arm64.tar.gz"
-      sha256 "9249430d83c5b023af0bd2ee50565b9f2cdf7ef09751df8cbdf7da7f88de033c"
+      url "https://github.com/vangie/zspace-cli/releases/download/v0.1.5/zspace_0.1.5_linux_arm64.tar.gz"
+      sha256 "df2dfc513d6142e44a0516d89777d711ace9f3bd9c9e6ba92cae6fe2810405c5"
       define_method(:install) do
         bin.install "zspace"
         bin.install "zspace-mcp"
